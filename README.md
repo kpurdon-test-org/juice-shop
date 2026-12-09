@@ -245,4 +245,4 @@ OWASP Juice Shop and any contributions are Copyright © by Bjoern Kimminich & th
 
 ![Juice Shop Logo](https://raw.githubusercontent.com/bkimminich/juice-shop/master/frontend/src/assets/public/images/JuiceShop_Logo_400px.png)
 
-<!-- SMS-4177 dev3 validation -->
+<!-- SMS-4177 dev3 validation --><!-- SMS-4177 legacy-read-dual-write -->
